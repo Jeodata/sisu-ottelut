@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:15:26+02:00",
+  "generated_at": "2026-11-29T16:20:25+02:00",
   "date": "2026-11-29",
   "date_fi": "29.11.2026",
   "club": {
@@ -293,7 +293,7 @@
       "date": "29.11.2026",
       "time": "15:30",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "U13 Sininen",
       "level_id": 1144,
@@ -301,7 +301,7 @@
       "rink": "HML hh",
       "rink_id": null,
       "small_area": false,
-      "spectators": 0,
+      "spectators": 50,
       "venue": "away",
       "sisu_team": {
         "team_id": 1368626549,
@@ -348,7 +348,7 @@
       "date": "29.11.2026",
       "time": "15:30",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "U13 Sininen",
       "level_id": 1144,
@@ -356,7 +356,7 @@
       "rink": "HML hh",
       "rink_id": null,
       "small_area": false,
-      "spectators": 0,
+      "spectators": 50,
       "venue": "away",
       "sisu_team": {
         "team_id": 1368626549,
