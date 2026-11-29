@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:05:26+02:00",
+  "generated_at": "2026-11-29T15:10:23+02:00",
   "date": "2026-11-29",
   "date_fi": "29.11.2026",
   "club": {
@@ -241,7 +241,7 @@
       "date": "29.11.2026",
       "time": "13:55",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "U16 II-divisioona",
       "level_id": 1161,
@@ -272,7 +272,7 @@
         "abbreviation": "SiSu",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 4,
+        "goals": 5,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1305184724.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -401,7 +401,7 @@
       "date": "29.11.2026",
       "time": "13:55",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "U16 II-divisioona",
       "level_id": 1161,
@@ -432,7 +432,7 @@
         "abbreviation": "SiSu",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 4,
+        "goals": 5,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1305184724.png?associationId=11015646",
         "logo_source": "team"
       },
