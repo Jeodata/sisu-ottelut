@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:25:33+02:00",
+  "generated_at": "2026-11-29T15:30:35+02:00",
   "date": "2026-11-29",
   "date_fi": "29.11.2026",
   "club": {
@@ -21,8 +21,8 @@
   },
   "counts": {
     "total": 6,
-    "upcoming": 1,
-    "live": 1,
+    "upcoming": 0,
+    "live": 2,
     "finished": 4,
     "other": 0,
     "teams": 37
@@ -262,7 +262,7 @@
         "abbreviation": "TuTo Ak",
         "association_id": 10112412,
         "logo": "assets/team-logos/f9aef1c89ddd7277acadc7866aed62e0d7cd39125af93c834cbb45f314a2ff4d.png",
-        "goals": 6,
+        "goals": 7,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/534547833.png?associationId=10112412",
         "logo_source": "team"
       },
@@ -292,8 +292,8 @@
       "game_id": 728049,
       "date": "29.11.2026",
       "time": "15:30",
-      "status": "upcoming",
-      "status_code": 0,
+      "status": "live",
+      "status_code": 1,
       "finished_type": null,
       "level": "U13 Sininen",
       "level_id": 1144,
@@ -314,7 +314,7 @@
         "abbreviation": "HPK Musta",
         "association_id": 10114740,
         "logo": "assets/team-logos/3e4641fb7cad94971cc6b921dc2c36c4d37e633252b7c833774865551168fc34.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626737.png?associationId=10114740",
         "logo_source": "team"
       },
@@ -324,7 +324,7 @@
         "abbreviation": "SiSu punainen",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626549.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -341,60 +341,7 @@
       "public_game_id": 2715127
     }
   ],
-  "upcoming": [
-    {
-      "game_id": 728049,
-      "date": "29.11.2026",
-      "time": "15:30",
-      "status": "upcoming",
-      "status_code": 0,
-      "finished_type": null,
-      "level": "U13 Sininen",
-      "level_id": 1144,
-      "sub_serie_id": null,
-      "rink": "HML hh",
-      "rink_id": null,
-      "small_area": false,
-      "spectators": 0,
-      "venue": "away",
-      "sisu_team": {
-        "team_id": 1368626549,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U13 punainen",
-        "abbreviation": "SiSu punainen"
-      },
-      "home": {
-        "team_id": 1368626737,
-        "name": null,
-        "abbreviation": "HPK Musta",
-        "association_id": 10114740,
-        "logo": "assets/team-logos/3e4641fb7cad94971cc6b921dc2c36c4d37e633252b7c833774865551168fc34.png",
-        "goals": null,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626737.png?associationId=10114740",
-        "logo_source": "team"
-      },
-      "away": {
-        "team_id": 1368626549,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U13 punainen",
-        "abbreviation": "SiSu punainen",
-        "association_id": 11015646,
-        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": null,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626549.png?associationId=11015646",
-        "logo_source": "team"
-      },
-      "score": null,
-      "period_scores": null,
-      "urls": {
-        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2715127&lang=fi"
-      },
-      "link_is_specific": true,
-      "link_source": "getgames_cache",
-      "denied_results": false,
-      "denied_stats": false,
-      "no_score_tracking": false,
-      "public_game_id": 2715127
-    }
-  ],
+  "upcoming": [],
   "live": [
     {
       "game_id": 771767,
@@ -422,7 +369,7 @@
         "abbreviation": "TuTo Ak",
         "association_id": 10112412,
         "logo": "assets/team-logos/f9aef1c89ddd7277acadc7866aed62e0d7cd39125af93c834cbb45f314a2ff4d.png",
-        "goals": 6,
+        "goals": 7,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/534547833.png?associationId=10112412",
         "logo_source": "team"
       },
@@ -447,6 +394,58 @@
       "denied_stats": false,
       "no_score_tracking": false,
       "public_game_id": 2758495
+    },
+    {
+      "game_id": 728049,
+      "date": "29.11.2026",
+      "time": "15:30",
+      "status": "live",
+      "status_code": 1,
+      "finished_type": null,
+      "level": "U13 Sininen",
+      "level_id": 1144,
+      "sub_serie_id": null,
+      "rink": "HML hh",
+      "rink_id": null,
+      "small_area": false,
+      "spectators": 0,
+      "venue": "away",
+      "sisu_team": {
+        "team_id": 1368626549,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U13 punainen",
+        "abbreviation": "SiSu punainen"
+      },
+      "home": {
+        "team_id": 1368626737,
+        "name": null,
+        "abbreviation": "HPK Musta",
+        "association_id": 10114740,
+        "logo": "assets/team-logos/3e4641fb7cad94971cc6b921dc2c36c4d37e633252b7c833774865551168fc34.png",
+        "goals": 0,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626737.png?associationId=10114740",
+        "logo_source": "team"
+      },
+      "away": {
+        "team_id": 1368626549,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U13 punainen",
+        "abbreviation": "SiSu punainen",
+        "association_id": 11015646,
+        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
+        "goals": 0,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626549.png?associationId=11015646",
+        "logo_source": "team"
+      },
+      "score": null,
+      "period_scores": null,
+      "urls": {
+        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2715127&lang=fi"
+      },
+      "link_is_specific": true,
+      "link_source": "getgames_cache",
+      "denied_results": false,
+      "denied_stats": false,
+      "no_score_tracking": false,
+      "public_game_id": 2715127
     }
   ],
   "finished": [
