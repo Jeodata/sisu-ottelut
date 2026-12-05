@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:30:23+02:00",
+  "generated_at": "2026-12-05T11:35:24+02:00",
   "date": "2026-12-05",
   "date_fi": "05.12.2026",
   "club": {
@@ -85,7 +85,7 @@
       "date": "05.12.2026",
       "time": "11:15",
       "status": "live",
-      "status_code": 11,
+      "status_code": 13,
       "finished_type": null,
       "level": "U13 Sininen",
       "level_id": 1144,
@@ -765,7 +765,7 @@
       "date": "05.12.2026",
       "time": "11:15",
       "status": "live",
-      "status_code": 11,
+      "status_code": 13,
       "finished_type": null,
       "level": "U13 Sininen",
       "level_id": 1144,
