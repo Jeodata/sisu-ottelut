@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:00:26+02:00",
+  "generated_at": "2026-12-05T14:05:23+02:00",
   "date": "2026-12-05",
   "date_fi": "05.12.2026",
   "club": {
@@ -22,8 +22,8 @@
   "counts": {
     "total": 8,
     "upcoming": 4,
-    "live": 2,
-    "finished": 2,
+    "live": 1,
+    "finished": 3,
     "other": 0,
     "teams": 37
   },
@@ -136,16 +136,16 @@
       "game_id": 758274,
       "date": "05.12.2026",
       "time": "12:45",
-      "status": "live",
-      "status_code": 16,
-      "finished_type": null,
+      "status": "finished",
+      "status_code": 2,
+      "finished_type": "regulation",
       "level": "U11 sarja",
       "level_id": 1142,
       "sub_serie_id": null,
       "rink": "Hakio C",
       "rink_id": null,
       "small_area": false,
-      "spectators": 0,
+      "spectators": 20,
       "venue": "home",
       "sisu_team": {
         "team_id": 1368627586,
@@ -172,7 +172,7 @@
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627744.png?associationId=10658853",
         "logo_source": "team"
       },
-      "score": null,
+      "score": "3-5",
       "period_scores": null,
       "urls": {
         "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2745330&lang=fi"
@@ -189,7 +189,7 @@
       "date": "05.12.2026",
       "time": "13:45",
       "status": "live",
-      "status_code": 11,
+      "status_code": 12,
       "finished_type": null,
       "level": "U11 sarja",
       "level_id": 1142,
@@ -210,7 +210,7 @@
         "abbreviation": "KOOVEE Black",
         "association_id": 10114669,
         "logo": "assets/team-logos/48279770bcd418a496009114d1fa4562437a33074065253af93f7b55074ad433.png",
-        "goals": 1,
+        "goals": 2,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627634.png?associationId=10114669",
         "logo_source": "team"
       },
@@ -220,7 +220,7 @@
         "abbreviation": "SiSu Punainen",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 1,
+        "goals": 2,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627585.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -657,63 +657,11 @@
   ],
   "live": [
     {
-      "game_id": 758274,
-      "date": "05.12.2026",
-      "time": "12:45",
-      "status": "live",
-      "status_code": 16,
-      "finished_type": null,
-      "level": "U11 sarja",
-      "level_id": 1142,
-      "sub_serie_id": null,
-      "rink": "Hakio C",
-      "rink_id": null,
-      "small_area": false,
-      "spectators": 0,
-      "venue": "home",
-      "sisu_team": {
-        "team_id": 1368627586,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U11 Valkoinen",
-        "abbreviation": "SiSu Valkoinen"
-      },
-      "home": {
-        "team_id": 1368627586,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U11 Valkoinen",
-        "abbreviation": "SiSu Valkoinen",
-        "association_id": 11015646,
-        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 3,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627586.png?associationId=11015646",
-        "logo_source": "team"
-      },
-      "away": {
-        "team_id": 1368627744,
-        "name": null,
-        "abbreviation": "Uplakers Valkoiset",
-        "association_id": 10658853,
-        "logo": "assets/team-logos/48a54e6ae59915b7c12f995e1c04c55054cde648d0778411b61a9b9f2b44fa97.png",
-        "goals": 5,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627744.png?associationId=10658853",
-        "logo_source": "team"
-      },
-      "score": null,
-      "period_scores": null,
-      "urls": {
-        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2745330&lang=fi"
-      },
-      "link_is_specific": true,
-      "link_source": "getgames_cache",
-      "denied_results": false,
-      "denied_stats": false,
-      "no_score_tracking": false,
-      "public_game_id": 2745330
-    },
-    {
       "game_id": 757940,
       "date": "05.12.2026",
       "time": "13:45",
       "status": "live",
-      "status_code": 11,
+      "status_code": 12,
       "finished_type": null,
       "level": "U11 sarja",
       "level_id": 1142,
@@ -734,7 +682,7 @@
         "abbreviation": "KOOVEE Black",
         "association_id": 10114669,
         "logo": "assets/team-logos/48279770bcd418a496009114d1fa4562437a33074065253af93f7b55074ad433.png",
-        "goals": 1,
+        "goals": 2,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627634.png?associationId=10114669",
         "logo_source": "team"
       },
@@ -744,7 +692,7 @@
         "abbreviation": "SiSu Punainen",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 1,
+        "goals": 2,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627585.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -865,6 +813,58 @@
       "denied_stats": false,
       "no_score_tracking": false,
       "public_game_id": 2715132
+    },
+    {
+      "game_id": 758274,
+      "date": "05.12.2026",
+      "time": "12:45",
+      "status": "finished",
+      "status_code": 2,
+      "finished_type": "regulation",
+      "level": "U11 sarja",
+      "level_id": 1142,
+      "sub_serie_id": null,
+      "rink": "Hakio C",
+      "rink_id": null,
+      "small_area": false,
+      "spectators": 20,
+      "venue": "home",
+      "sisu_team": {
+        "team_id": 1368627586,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U11 Valkoinen",
+        "abbreviation": "SiSu Valkoinen"
+      },
+      "home": {
+        "team_id": 1368627586,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U11 Valkoinen",
+        "abbreviation": "SiSu Valkoinen",
+        "association_id": 11015646,
+        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
+        "goals": 3,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627586.png?associationId=11015646",
+        "logo_source": "team"
+      },
+      "away": {
+        "team_id": 1368627744,
+        "name": null,
+        "abbreviation": "Uplakers Valkoiset",
+        "association_id": 10658853,
+        "logo": "assets/team-logos/48a54e6ae59915b7c12f995e1c04c55054cde648d0778411b61a9b9f2b44fa97.png",
+        "goals": 5,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627744.png?associationId=10658853",
+        "logo_source": "team"
+      },
+      "score": "3-5",
+      "period_scores": null,
+      "urls": {
+        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2745330&lang=fi"
+      },
+      "link_is_specific": true,
+      "link_source": "getgames_cache",
+      "denied_results": false,
+      "denied_stats": false,
+      "no_score_tracking": false,
+      "public_game_id": 2745330
     }
   ],
   "teams": [
