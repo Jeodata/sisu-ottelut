@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:50:25+02:00",
+  "generated_at": "2026-12-05T09:55:34+02:00",
   "date": "2026-12-05",
   "date_fi": "05.12.2026",
   "club": {
@@ -33,7 +33,7 @@
       "date": "05.12.2026",
       "time": "09:30",
       "status": "live",
-      "status_code": 11,
+      "status_code": 13,
       "finished_type": null,
       "level": "U13 Valkoinen",
       "level_id": 1146,
@@ -817,7 +817,7 @@
       "date": "05.12.2026",
       "time": "09:30",
       "status": "live",
-      "status_code": 11,
+      "status_code": 13,
       "finished_type": null,
       "level": "U13 Valkoinen",
       "level_id": 1146,
