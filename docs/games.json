@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:30:23+02:00",
+  "generated_at": "2026-12-05T13:35:36+02:00",
   "date": "2026-12-05",
   "date_fi": "05.12.2026",
   "club": {
@@ -21,8 +21,8 @@
   },
   "counts": {
     "total": 8,
-    "upcoming": 5,
-    "live": 1,
+    "upcoming": 4,
+    "live": 2,
     "finished": 2,
     "other": 0,
     "teams": 37
@@ -137,7 +137,7 @@
       "date": "05.12.2026",
       "time": "12:45",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "U11 sarja",
       "level_id": 1142,
@@ -188,8 +188,8 @@
       "game_id": 757940,
       "date": "05.12.2026",
       "time": "13:45",
-      "status": "upcoming",
-      "status_code": 0,
+      "status": "live",
+      "status_code": 11,
       "finished_type": null,
       "level": "U11 sarja",
       "level_id": 1142,
@@ -210,7 +210,7 @@
         "abbreviation": "KOOVEE Black",
         "association_id": 10114669,
         "logo": "assets/team-logos/48279770bcd418a496009114d1fa4562437a33074065253af93f7b55074ad433.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627634.png?associationId=10114669",
         "logo_source": "team"
       },
@@ -220,7 +220,7 @@
         "abbreviation": "SiSu Punainen",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627585.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -447,58 +447,6 @@
   ],
   "upcoming": [
     {
-      "game_id": 757940,
-      "date": "05.12.2026",
-      "time": "13:45",
-      "status": "upcoming",
-      "status_code": 0,
-      "finished_type": null,
-      "level": "U11 sarja",
-      "level_id": 1142,
-      "sub_serie_id": null,
-      "rink": "Tesoma 1",
-      "rink_id": null,
-      "small_area": false,
-      "spectators": 0,
-      "venue": "away",
-      "sisu_team": {
-        "team_id": 1368627585,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U11 Punainen",
-        "abbreviation": "SiSu Punainen"
-      },
-      "home": {
-        "team_id": 1368627634,
-        "name": null,
-        "abbreviation": "KOOVEE Black",
-        "association_id": 10114669,
-        "logo": "assets/team-logos/48279770bcd418a496009114d1fa4562437a33074065253af93f7b55074ad433.png",
-        "goals": null,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627634.png?associationId=10114669",
-        "logo_source": "team"
-      },
-      "away": {
-        "team_id": 1368627585,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U11 Punainen",
-        "abbreviation": "SiSu Punainen",
-        "association_id": 11015646,
-        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": null,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627585.png?associationId=11015646",
-        "logo_source": "team"
-      },
-      "score": null,
-      "period_scores": null,
-      "urls": {
-        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2744956&lang=fi"
-      },
-      "link_is_specific": true,
-      "link_source": "getgames_cache",
-      "denied_results": false,
-      "denied_stats": false,
-      "no_score_tracking": false,
-      "public_game_id": 2744956
-    },
-    {
       "game_id": 758275,
       "date": "05.12.2026",
       "time": "14:15",
@@ -713,7 +661,7 @@
       "date": "05.12.2026",
       "time": "12:45",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "U11 sarja",
       "level_id": 1142,
@@ -759,6 +707,58 @@
       "denied_stats": false,
       "no_score_tracking": false,
       "public_game_id": 2745330
+    },
+    {
+      "game_id": 757940,
+      "date": "05.12.2026",
+      "time": "13:45",
+      "status": "live",
+      "status_code": 11,
+      "finished_type": null,
+      "level": "U11 sarja",
+      "level_id": 1142,
+      "sub_serie_id": null,
+      "rink": "Tesoma 1",
+      "rink_id": null,
+      "small_area": false,
+      "spectators": 0,
+      "venue": "away",
+      "sisu_team": {
+        "team_id": 1368627585,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U11 Punainen",
+        "abbreviation": "SiSu Punainen"
+      },
+      "home": {
+        "team_id": 1368627634,
+        "name": null,
+        "abbreviation": "KOOVEE Black",
+        "association_id": 10114669,
+        "logo": "assets/team-logos/48279770bcd418a496009114d1fa4562437a33074065253af93f7b55074ad433.png",
+        "goals": 0,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627634.png?associationId=10114669",
+        "logo_source": "team"
+      },
+      "away": {
+        "team_id": 1368627585,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U11 Punainen",
+        "abbreviation": "SiSu Punainen",
+        "association_id": 11015646,
+        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
+        "goals": 0,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627585.png?associationId=11015646",
+        "logo_source": "team"
+      },
+      "score": null,
+      "period_scores": null,
+      "urls": {
+        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2744956&lang=fi"
+      },
+      "link_is_specific": true,
+      "link_source": "getgames_cache",
+      "denied_results": false,
+      "denied_stats": false,
+      "no_score_tracking": false,
+      "public_game_id": 2744956
     }
   ],
   "finished": [
