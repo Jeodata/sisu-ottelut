@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:05:26+02:00",
+  "generated_at": "2026-12-05T15:10:25+02:00",
   "date": "2026-12-05",
   "date_fi": "05.12.2026",
   "club": {
@@ -241,7 +241,7 @@
       "date": "05.12.2026",
       "time": "14:15",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "U11 sarja",
       "level_id": 1142,
@@ -609,7 +609,7 @@
       "date": "05.12.2026",
       "time": "14:15",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "U11 sarja",
       "level_id": 1142,
