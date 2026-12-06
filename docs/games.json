@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:45:24+02:00",
+  "generated_at": "2026-12-06T12:50:28+02:00",
   "date": "2026-12-06",
   "date_fi": "06.12.2026",
   "club": {
@@ -137,7 +137,7 @@
       "date": "06.12.2026",
       "time": "12:00",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "Harjoitusottelut, U13",
       "level_id": 1170,
@@ -401,7 +401,7 @@
       "date": "06.12.2026",
       "time": "12:00",
       "status": "live",
-      "status_code": 13,
+      "status_code": 15,
       "finished_type": null,
       "level": "Harjoitusottelut, U13",
       "level_id": 1170,
