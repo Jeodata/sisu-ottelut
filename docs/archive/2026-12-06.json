@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:40:32+02:00",
+  "generated_at": "2026-12-06T16:45:23+02:00",
   "date": "2026-12-06",
   "date_fi": "06.12.2026",
   "club": {
@@ -241,7 +241,7 @@
       "date": "06.12.2026",
       "time": "15:15",
       "status": "live",
-      "status_code": 14,
+      "status_code": 15,
       "finished_type": null,
       "level": "U16 II-divisioona",
       "level_id": 1161,
@@ -296,7 +296,7 @@
       "date": "06.12.2026",
       "time": "15:15",
       "status": "live",
-      "status_code": 14,
+      "status_code": 15,
       "finished_type": null,
       "level": "U16 II-divisioona",
       "level_id": 1161,
