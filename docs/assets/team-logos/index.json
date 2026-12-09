@@ -225,7 +225,7 @@
   },
   "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368625931.png?associationId=11019913": {
     "file": "6c2501c09ed4503360b9164170546f23c4f597c32907cbb1ab426aebb15e76b2.png",
-    "checked_at": 1796115393.3797562
+    "checked_at": 1796779018.1807718
   },
   "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/696498003.png?associationId=10111031": {
     "file": "e0592fe81c8aa2ae4ff5aeca72e31be5a1fc23790601e393512e3f2196ae4be1.png",
@@ -262,5 +262,9 @@
   "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368630397.png?associationId=10114740": {
     "file": "3e4641fb7cad94971cc6b921dc2c36c4d37e633252b7c833774865551168fc34.png",
     "checked_at": 1796318127.1088507
+  },
+  "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368625896.png?associationId=50005147": {
+    "file": "ac1aebfd900b467b7ebec4c099dc4349c6be2ae59a35b7b4a245e0e666875004.png",
+    "checked_at": 1796779018.1807718
   }
 }
