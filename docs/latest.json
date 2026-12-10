@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T20:53:00+02:00",
-  "date": "2026-12-09",
-  "date_fi": "09.12.2026",
+  "generated_at": "2026-12-10T10:15:05+02:00",
+  "date": "2026-12-10",
+  "date_fi": "10.12.2026",
   "club": {
     "id": "11015646",
     "name": "SISU HOCKEY HÄMEENLINNA RY",
@@ -20,123 +20,17 @@
     "format": "json"
   },
   "counts": {
-    "total": 1,
+    "total": 0,
     "upcoming": 0,
     "live": 0,
-    "finished": 1,
+    "finished": 0,
     "other": 0,
     "teams": 37
   },
-  "games": [
-    {
-      "game_id": 771773,
-      "date": "09.12.2026",
-      "time": "18:40",
-      "status": "finished",
-      "status_code": 2,
-      "finished_type": "regulation",
-      "level": "U16 II-divisioona",
-      "level_id": 1161,
-      "sub_serie_id": null,
-      "rink": "Hollola",
-      "rink_id": null,
-      "small_area": false,
-      "spectators": 22,
-      "venue": "away",
-      "sisu_team": {
-        "team_id": 1305184724,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U16",
-        "abbreviation": "SiSu"
-      },
-      "home": {
-        "team_id": 1368623392,
-        "name": null,
-        "abbreviation": "Pelicans Team",
-        "association_id": 11019913,
-        "logo": "assets/team-logos/6c2501c09ed4503360b9164170546f23c4f597c32907cbb1ab426aebb15e76b2.png",
-        "goals": 5,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368623392.png?associationId=11019913",
-        "logo_source": "team"
-      },
-      "away": {
-        "team_id": 1305184724,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U16",
-        "abbreviation": "SiSu",
-        "association_id": 11015646,
-        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 2,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1305184724.png?associationId=11015646",
-        "logo_source": "team"
-      },
-      "score": "5-2",
-      "period_scores": null,
-      "urls": {
-        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2758500&lang=fi"
-      },
-      "link_is_specific": true,
-      "link_source": "getgames_cache",
-      "denied_results": false,
-      "denied_stats": false,
-      "no_score_tracking": false,
-      "public_game_id": 2758500
-    }
-  ],
+  "games": [],
   "upcoming": [],
   "live": [],
-  "finished": [
-    {
-      "game_id": 771773,
-      "date": "09.12.2026",
-      "time": "18:40",
-      "status": "finished",
-      "status_code": 2,
-      "finished_type": "regulation",
-      "level": "U16 II-divisioona",
-      "level_id": 1161,
-      "sub_serie_id": null,
-      "rink": "Hollola",
-      "rink_id": null,
-      "small_area": false,
-      "spectators": 22,
-      "venue": "away",
-      "sisu_team": {
-        "team_id": 1305184724,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U16",
-        "abbreviation": "SiSu"
-      },
-      "home": {
-        "team_id": 1368623392,
-        "name": null,
-        "abbreviation": "Pelicans Team",
-        "association_id": 11019913,
-        "logo": "assets/team-logos/6c2501c09ed4503360b9164170546f23c4f597c32907cbb1ab426aebb15e76b2.png",
-        "goals": 5,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368623392.png?associationId=11019913",
-        "logo_source": "team"
-      },
-      "away": {
-        "team_id": 1305184724,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U16",
-        "abbreviation": "SiSu",
-        "association_id": 11015646,
-        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 2,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1305184724.png?associationId=11015646",
-        "logo_source": "team"
-      },
-      "score": "5-2",
-      "period_scores": null,
-      "urls": {
-        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2758500&lang=fi"
-      },
-      "link_is_specific": true,
-      "link_source": "getgames_cache",
-      "denied_results": false,
-      "denied_stats": false,
-      "no_score_tracking": false,
-      "public_game_id": 2758500
-    }
-  ],
+  "finished": [],
   "teams": [
     {
       "team_id": 1251467171,
@@ -1247,12 +1141,69 @@
           "public_game_id": 2763354
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "date_fi": "20.12.2026",
+      "games": [
+        {
+          "game_id": 776627,
+          "date": "20.12.2026",
+          "time": "16:30",
+          "status": "upcoming",
+          "status_code": 0,
+          "finished_type": null,
+          "level": "U18 III-divisioona",
+          "level_id": 1159,
+          "sub_serie_id": null,
+          "rink": "Hyvinkää",
+          "rink_id": null,
+          "small_area": false,
+          "spectators": 0,
+          "venue": "away",
+          "sisu_team": {
+            "team_id": 1368629034,
+            "name": "SISU HOCKEY HÄMEENLINNA  RY U18",
+            "abbreviation": "SiSu"
+          },
+          "home": {
+            "team_id": 1368625896,
+            "name": null,
+            "abbreviation": "HYRI 2",
+            "association_id": 50005147,
+            "logo": "assets/team-logos/ac1aebfd900b467b7ebec4c099dc4349c6be2ae59a35b7b4a245e0e666875004.png",
+            "goals": null,
+            "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368625896.png?associationId=50005147",
+            "logo_source": "team"
+          },
+          "away": {
+            "team_id": 1368629034,
+            "name": "SISU HOCKEY HÄMEENLINNA  RY U18",
+            "abbreviation": "SiSu",
+            "association_id": 11015646,
+            "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
+            "goals": null,
+            "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368629034.png?associationId=11015646",
+            "logo_source": "team"
+          },
+          "score": null,
+          "period_scores": null,
+          "urls": {
+            "gamecentre": "https://tulospalvelu.leijonat.fi/"
+          },
+          "link_is_specific": false,
+          "link_source": "unresolved",
+          "denied_results": false,
+          "denied_stats": false,
+          "no_score_tracking": false
+        }
+      ]
     }
   ],
   "public_link_resolution": {
-    "resolved": 19,
+    "resolved": 18,
     "total": 19,
-    "unresolved": 0,
-    "queries": 0
+    "unresolved": 1,
+    "queries": 4
   }
 }
