@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:35:23+02:00",
+  "generated_at": "2026-12-12T20:40:24+02:00",
   "date": "2026-12-12",
   "date_fi": "12.12.2026",
   "club": {
@@ -22,8 +22,8 @@
   "counts": {
     "total": 8,
     "upcoming": 0,
-    "live": 1,
-    "finished": 7,
+    "live": 0,
+    "finished": 8,
     "other": 0,
     "teams": 37
   },
@@ -396,16 +396,16 @@
       "game_id": 771775,
       "date": "12.12.2026",
       "time": "18:45",
-      "status": "live",
-      "status_code": 15,
-      "finished_type": null,
+      "status": "finished",
+      "status_code": 2,
+      "finished_type": "regulation",
       "level": "U16 II-divisioona",
       "level_id": 1161,
       "sub_serie_id": null,
       "rink": "Hakio C",
       "rink_id": null,
       "small_area": false,
-      "spectators": 0,
+      "spectators": 40,
       "venue": "home",
       "sisu_team": {
         "team_id": 1305184724,
@@ -418,7 +418,7 @@
         "abbreviation": "SiSu",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 2,
+        "goals": 3,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1305184724.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -432,7 +432,7 @@
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1211305523.png?associationId=10114423",
         "logo_source": "team"
       },
-      "score": null,
+      "score": "3-4",
       "period_scores": null,
       "urls": {
         "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2758502&lang=fi"
@@ -446,60 +446,7 @@
     }
   ],
   "upcoming": [],
-  "live": [
-    {
-      "game_id": 771775,
-      "date": "12.12.2026",
-      "time": "18:45",
-      "status": "live",
-      "status_code": 15,
-      "finished_type": null,
-      "level": "U16 II-divisioona",
-      "level_id": 1161,
-      "sub_serie_id": null,
-      "rink": "Hakio C",
-      "rink_id": null,
-      "small_area": false,
-      "spectators": 0,
-      "venue": "home",
-      "sisu_team": {
-        "team_id": 1305184724,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U16",
-        "abbreviation": "SiSu"
-      },
-      "home": {
-        "team_id": 1305184724,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U16",
-        "abbreviation": "SiSu",
-        "association_id": 11015646,
-        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 2,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1305184724.png?associationId=11015646",
-        "logo_source": "team"
-      },
-      "away": {
-        "team_id": 1211305523,
-        "name": null,
-        "abbreviation": "Hokkarit",
-        "association_id": 10114423,
-        "logo": "assets/team-logos/c626fc56f73546ff1e391e4d045dbac83e55fe0391d626c37f1c2e96fd8311ff.png",
-        "goals": 4,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1211305523.png?associationId=10114423",
-        "logo_source": "team"
-      },
-      "score": null,
-      "period_scores": null,
-      "urls": {
-        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2758502&lang=fi"
-      },
-      "link_is_specific": true,
-      "link_source": "getgames_cache",
-      "denied_results": false,
-      "denied_stats": false,
-      "no_score_tracking": false,
-      "public_game_id": 2758502
-    }
-  ],
+  "live": [],
   "finished": [
     {
       "game_id": 757949,
@@ -864,6 +811,58 @@
       "denied_stats": false,
       "no_score_tracking": false,
       "public_game_id": 2743073
+    },
+    {
+      "game_id": 771775,
+      "date": "12.12.2026",
+      "time": "18:45",
+      "status": "finished",
+      "status_code": 2,
+      "finished_type": "regulation",
+      "level": "U16 II-divisioona",
+      "level_id": 1161,
+      "sub_serie_id": null,
+      "rink": "Hakio C",
+      "rink_id": null,
+      "small_area": false,
+      "spectators": 40,
+      "venue": "home",
+      "sisu_team": {
+        "team_id": 1305184724,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U16",
+        "abbreviation": "SiSu"
+      },
+      "home": {
+        "team_id": 1305184724,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U16",
+        "abbreviation": "SiSu",
+        "association_id": 11015646,
+        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
+        "goals": 3,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1305184724.png?associationId=11015646",
+        "logo_source": "team"
+      },
+      "away": {
+        "team_id": 1211305523,
+        "name": null,
+        "abbreviation": "Hokkarit",
+        "association_id": 10114423,
+        "logo": "assets/team-logos/c626fc56f73546ff1e391e4d045dbac83e55fe0391d626c37f1c2e96fd8311ff.png",
+        "goals": 4,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1211305523.png?associationId=10114423",
+        "logo_source": "team"
+      },
+      "score": "3-4",
+      "period_scores": null,
+      "urls": {
+        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2758502&lang=fi"
+      },
+      "link_is_specific": true,
+      "link_source": "getgames_cache",
+      "denied_results": false,
+      "denied_stats": false,
+      "no_score_tracking": false,
+      "public_game_id": 2758502
     }
   ],
   "teams": [
