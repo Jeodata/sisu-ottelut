@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:40:24+02:00",
+  "generated_at": "2026-12-12T16:45:23+02:00",
   "date": "2026-12-12",
   "date_fi": "12.12.2026",
   "club": {
@@ -262,7 +262,7 @@
         "abbreviation": "SiSu Punainen",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 0,
+        "goals": 1,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627073.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -314,7 +314,7 @@
         "abbreviation": "Pingviinit",
         "association_id": 10114517,
         "logo": "assets/team-logos/15e77b9362bb2a9da43ecae081de721f2301ef75e551cc95c22891997ffd3cd5.png",
-        "goals": 1,
+        "goals": 2,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626762.png?associationId=10114517",
         "logo_source": "team"
       },
@@ -324,7 +324,7 @@
         "abbreviation": "SiSu valkoinen",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 1,
+        "goals": 2,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626550.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -578,7 +578,7 @@
         "abbreviation": "SiSu Punainen",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 0,
+        "goals": 1,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368627073.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -630,7 +630,7 @@
         "abbreviation": "Pingviinit",
         "association_id": 10114517,
         "logo": "assets/team-logos/15e77b9362bb2a9da43ecae081de721f2301ef75e551cc95c22891997ffd3cd5.png",
-        "goals": 1,
+        "goals": 2,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626762.png?associationId=10114517",
         "logo_source": "team"
       },
@@ -640,7 +640,7 @@
         "abbreviation": "SiSu valkoinen",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": 1,
+        "goals": 2,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368626550.png?associationId=11015646",
         "logo_source": "team"
       },
