@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:20:25+02:00",
+  "generated_at": "2026-12-13T17:25:26+02:00",
   "date": "2026-12-13",
   "date_fi": "13.12.2026",
   "club": {
@@ -428,7 +428,7 @@
         "abbreviation": "Kurra",
         "association_id": 10111031,
         "logo": "assets/team-logos/e0592fe81c8aa2ae4ff5aeca72e31be5a1fc23790601e393512e3f2196ae4be1.png",
-        "goals": 1,
+        "goals": 3,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/696498003.png?associationId=10111031",
         "logo_source": "team"
       },
@@ -483,7 +483,7 @@
         "abbreviation": "Kurra",
         "association_id": 10111031,
         "logo": "assets/team-logos/e0592fe81c8aa2ae4ff5aeca72e31be5a1fc23790601e393512e3f2196ae4be1.png",
-        "goals": 1,
+        "goals": 3,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/696498003.png?associationId=10111031",
         "logo_source": "team"
       },
