@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:25:25+02:00",
+  "generated_at": "2026-12-13T16:30:25+02:00",
   "date": "2026-12-13",
   "date_fi": "13.12.2026",
   "club": {
@@ -21,8 +21,8 @@
   },
   "counts": {
     "total": 8,
-    "upcoming": 1,
-    "live": 2,
+    "upcoming": 0,
+    "live": 3,
     "finished": 5,
     "other": 0,
     "teams": 37
@@ -396,8 +396,8 @@
       "game_id": 776618,
       "date": "13.12.2026",
       "time": "17:00",
-      "status": "upcoming",
-      "status_code": 0,
+      "status": "live",
+      "status_code": 11,
       "finished_type": null,
       "level": "U18 III-divisioona",
       "level_id": 1159,
@@ -418,7 +418,7 @@
         "abbreviation": "SiSu",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368629034.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -428,7 +428,7 @@
         "abbreviation": "Kurra",
         "association_id": 10111031,
         "logo": "assets/team-logos/e0592fe81c8aa2ae4ff5aeca72e31be5a1fc23790601e393512e3f2196ae4be1.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/696498003.png?associationId=10111031",
         "logo_source": "team"
       },
@@ -445,60 +445,7 @@
       "public_game_id": 2763349
     }
   ],
-  "upcoming": [
-    {
-      "game_id": 776618,
-      "date": "13.12.2026",
-      "time": "17:00",
-      "status": "upcoming",
-      "status_code": 0,
-      "finished_type": null,
-      "level": "U18 III-divisioona",
-      "level_id": 1159,
-      "sub_serie_id": null,
-      "rink": "HML hh",
-      "rink_id": null,
-      "small_area": false,
-      "spectators": 0,
-      "venue": "home",
-      "sisu_team": {
-        "team_id": 1368629034,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U18",
-        "abbreviation": "SiSu"
-      },
-      "home": {
-        "team_id": 1368629034,
-        "name": "SISU HOCKEY HÄMEENLINNA  RY U18",
-        "abbreviation": "SiSu",
-        "association_id": 11015646,
-        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": null,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368629034.png?associationId=11015646",
-        "logo_source": "team"
-      },
-      "away": {
-        "team_id": 696498003,
-        "name": null,
-        "abbreviation": "Kurra",
-        "association_id": 10111031,
-        "logo": "assets/team-logos/e0592fe81c8aa2ae4ff5aeca72e31be5a1fc23790601e393512e3f2196ae4be1.png",
-        "goals": null,
-        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/696498003.png?associationId=10111031",
-        "logo_source": "team"
-      },
-      "score": null,
-      "period_scores": null,
-      "urls": {
-        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2763349&lang=fi"
-      },
-      "link_is_specific": true,
-      "link_source": "getgames_cache",
-      "denied_results": false,
-      "denied_stats": false,
-      "no_score_tracking": false,
-      "public_game_id": 2763349
-    }
-  ],
+  "upcoming": [],
   "live": [
     {
       "game_id": 767634,
@@ -603,6 +550,58 @@
       "denied_stats": false,
       "no_score_tracking": true,
       "public_game_id": 2755533
+    },
+    {
+      "game_id": 776618,
+      "date": "13.12.2026",
+      "time": "17:00",
+      "status": "live",
+      "status_code": 11,
+      "finished_type": null,
+      "level": "U18 III-divisioona",
+      "level_id": 1159,
+      "sub_serie_id": null,
+      "rink": "HML hh",
+      "rink_id": null,
+      "small_area": false,
+      "spectators": 0,
+      "venue": "home",
+      "sisu_team": {
+        "team_id": 1368629034,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U18",
+        "abbreviation": "SiSu"
+      },
+      "home": {
+        "team_id": 1368629034,
+        "name": "SISU HOCKEY HÄMEENLINNA  RY U18",
+        "abbreviation": "SiSu",
+        "association_id": 11015646,
+        "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
+        "goals": 0,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368629034.png?associationId=11015646",
+        "logo_source": "team"
+      },
+      "away": {
+        "team_id": 696498003,
+        "name": null,
+        "abbreviation": "Kurra",
+        "association_id": 10111031,
+        "logo": "assets/team-logos/e0592fe81c8aa2ae4ff5aeca72e31be5a1fc23790601e393512e3f2196ae4be1.png",
+        "goals": 0,
+        "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/696498003.png?associationId=10111031",
+        "logo_source": "team"
+      },
+      "score": null,
+      "period_scores": null,
+      "urls": {
+        "gamecentre": "https://tulospalvelu.leijonat.fi/game?season=2027&gameid=2763349&lang=fi"
+      },
+      "link_is_specific": true,
+      "link_source": "getgames_cache",
+      "denied_results": false,
+      "denied_stats": false,
+      "no_score_tracking": false,
+      "public_game_id": 2763349
     }
   ],
   "finished": [
