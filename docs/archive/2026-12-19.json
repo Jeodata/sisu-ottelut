@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:30:27+02:00",
+  "generated_at": "2026-12-19T17:33:36+02:00",
   "date": "2026-12-19",
   "date_fi": "19.12.2026",
   "club": {
@@ -41,7 +41,7 @@
       "rink": "HML hh",
       "rink_id": null,
       "small_area": false,
-      "spectators": 0,
+      "spectators": 30,
       "venue": "home",
       "sisu_team": {
         "team_id": 1368629034,
@@ -96,7 +96,7 @@
       "rink": "HML hh",
       "rink_id": null,
       "small_area": false,
-      "spectators": 0,
+      "spectators": 30,
       "venue": "home",
       "sisu_team": {
         "team_id": 1368629034,
