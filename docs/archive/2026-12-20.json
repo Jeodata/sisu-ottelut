@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:21:29+02:00",
+  "generated_at": "2026-12-20T17:25:43+02:00",
   "date": "2026-12-20",
   "date_fi": "20.12.2026",
   "club": {
@@ -41,7 +41,7 @@
       "rink": "Hyvinkää",
       "rink_id": null,
       "small_area": false,
-      "spectators": 0,
+      "spectators": 57,
       "venue": "away",
       "sisu_team": {
         "team_id": 1368629034,
@@ -95,7 +95,7 @@
       "rink": "Hyvinkää",
       "rink_id": null,
       "small_area": false,
-      "spectators": 0,
+      "spectators": 57,
       "venue": "away",
       "sisu_team": {
         "team_id": 1368629034,
