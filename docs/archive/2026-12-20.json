@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:25:34+02:00",
+  "generated_at": "2026-12-20T16:30:28+02:00",
   "date": "2026-12-20",
   "date_fi": "20.12.2026",
   "club": {
@@ -21,8 +21,8 @@
   },
   "counts": {
     "total": 1,
-    "upcoming": 1,
-    "live": 0,
+    "upcoming": 0,
+    "live": 1,
     "finished": 0,
     "other": 0,
     "teams": 37
@@ -32,8 +32,8 @@
       "game_id": 776627,
       "date": "20.12.2026",
       "time": "16:30",
-      "status": "upcoming",
-      "status_code": 0,
+      "status": "live",
+      "status_code": 11,
       "finished_type": null,
       "level": "U18 III-divisioona",
       "level_id": 1159,
@@ -54,7 +54,7 @@
         "abbreviation": "HYRI 2",
         "association_id": 50005147,
         "logo": "assets/team-logos/ac1aebfd900b467b7ebec4c099dc4349c6be2ae59a35b7b4a245e0e666875004.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368625896.png?associationId=50005147",
         "logo_source": "team"
       },
@@ -64,7 +64,7 @@
         "abbreviation": "SiSu",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368629034.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -80,13 +80,14 @@
       "no_score_tracking": false
     }
   ],
-  "upcoming": [
+  "upcoming": [],
+  "live": [
     {
       "game_id": 776627,
       "date": "20.12.2026",
       "time": "16:30",
-      "status": "upcoming",
-      "status_code": 0,
+      "status": "live",
+      "status_code": 11,
       "finished_type": null,
       "level": "U18 III-divisioona",
       "level_id": 1159,
@@ -107,7 +108,7 @@
         "abbreviation": "HYRI 2",
         "association_id": 50005147,
         "logo": "assets/team-logos/ac1aebfd900b467b7ebec4c099dc4349c6be2ae59a35b7b4a245e0e666875004.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368625896.png?associationId=50005147",
         "logo_source": "team"
       },
@@ -117,7 +118,7 @@
         "abbreviation": "SiSu",
         "association_id": 11015646,
         "logo": "assets/team-logos/d0c897255590be362e4ecd5d218344264b16e5a7b3a8f70f0e6409b2a35605bb.png",
-        "goals": null,
+        "goals": 0,
         "logo_external": "https://d3lct1h2t2q714.cloudfront.net/transform/tulospalvelu/images/associations/weblogos/200x200/2027/teams/1368629034.png?associationId=11015646",
         "logo_source": "team"
       },
@@ -133,7 +134,6 @@
       "no_score_tracking": false
     }
   ],
-  "live": [],
   "finished": [],
   "teams": [
     {
